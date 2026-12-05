@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parvs Labs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Dots&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ParvsLabs.css">
+</head>
+<body>
+<header>
+<nav>
+<a href="index.html" class="logo">PARVS LABS</a>
+
+  <div class="hamburger-menu">
+    <div class="hamburger-icon">&#9776;</div>
+
+    <ul class="hamburger-dropdown">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="cart.html">Shopping Cart</a></li>
+    </ul>
+  </div>
+</nav>
+<h3> Select Your Next PC</h3>
+<p>Made from new and refurbished parts, tested thoroughly for 100% functionality</p>
+</header>
+<main class="catalog-grid">
+<article class="pc-card">
+<img src="IMG_3886.JPEG" alt="first">
+<div class="pc-card-content">
+<span class="tag">ASUS PRIME B550</span>
+
+<ul class="pc-card-specs">
+  <li><span>CPU:</span> <strong>Ryzen 5 5600X</strong></li>
+  <li><span>GPU:</span> <strong>RTX 3070</strong></li>
+  <li><span>RAM:</span> <strong>32GB DDR4</strong></li>
+  <li><span>Storage:</span> <strong>1TB NVMe SSD</strong></li>
+</ul>
+<script>
+ $(".pc-card").hover(
+  function() {
+    $(this).addClass("highlight");
+  },
+  function() {
+    $(this).removeClass("highlight");
+  }
+);
+</script>
+
+
+<a href="pc-detail.html" class="btn-active">View Full Specs</a>
+</div>
+</article>
+
+<article class="pc-card">
+<img src="IMG_3279.JPEG" alt="second">
+<div class="pc-card-content">
+<span class="tag">ASUS ROG Z390-E</span>
+
+<ul class="pc-card-specs">
+  <li><span>CPU:</span> <strong>INTEL i7 8700</strong></li>
+  <li><span>GPU:</span> <strong>NVIDIA GEFORCE RTX 3060 12GB</strong></li>
+  <li><span>RAM:</span> <strong>16GB (2x8) DDR4 3200MHz</strong></li>
+  <li><span>Storage:</span> <strong>1TB M.2 SSD</strong></li>
+</ul>
+
+<a href="pc-detail2.html" class="btn-active">View Full Specs</a>
+</div>
+</article>
+</main>
+<footer class="site-footer">
+<div class="footer-content">
+        <div class="payment-icons">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/visa.svg" alt="Visa">
+			    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/mastercard.svg" alt="Mastercard">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/applepay.svg" alt="Apple Pay">
+</div>
+<h4>&copy; 2026 Parvs Labs. All Rights Reserved.</h4>
+<p>Website by Janiece Fair</p>
+</div>
+</footer>
+
+</body>
+</html>

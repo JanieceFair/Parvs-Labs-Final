@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link
+  rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parvs Labs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Dots&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ParvsLabs.css">
+</head>
+<body>
+<header>
+<nav>
+<a href="index.html" class="logo">PARVS LABS</a>
+  <input type="text" id="searchBar" placeholder="Search PCs..." class="search-bar">
+
+<div class="product">
+    <a href="pc-detail.html" class="product-btn">
+        Gaming ASUS PRIME B550
+    </a>
+</div>
+
+<div class="product">
+    <a href="pc-detail2.html" class="product-btn">
+        ASUS Ryzen Z390-E
+    </a>
+</div>
+  <div class="hamburger-menu">
+    <div class="hamburger-icon">&#9776;</div>
+
+    <ul class="hamburger-dropdown">
+	<li><a href="index.html">Home</a></li>
+      <li><a href="catalog.html">Catalog</a></li>
+      <li><a href="cart.html">Shopping Cart</a></li>
+    </ul>
+  </div>
+</nav>
+
+</header>
+<h1>Contact Us</h1>
+
+<p>Questions about a build? Looking for a custom gaming PC? We're happy to help.</p>
+
+<main>
+
+<section class="review-container">
+
+<h2>Send Us a Message</h2>
+<form class="review-form">
+<label for="name">Full Name</label>
+<input type="text" id="name" name="name" placeholder="Enter your name" required>
+<label for="email">Email Address</label>
+<input type="email" id="email" name="email" placeholder="Enter your email" required>
+<label for="subject">Subject</label>
+<input type="text" id="subject" name="subject" placeholder="What can we help with?" required>
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="6" placeholder="Tell us about your question or custom build..." required></textarea>
+
+<div class="text-center-wrapper">
+<button type="submit" class="btn-active">Send Message</button>
+</div>
+</form>
+</section>
+<section class="contact-info">
+
+<h2>Business Information</h2>
+<p><strong>Email:</strong> aldaco.dj@gmail.com</p>
+<p><strong>Response Time:</strong> 24-48 Hours</p>
+<p><strong>Location:</strong> Colorado,USA</p>
+
+<p>We specialize in custom-built gaming PCs, workstations, and refurbished systems tested for 100% functionality.</p>
+</section>
+
+<section class="faq-section">
+<h2>Frequently Asked Question</h2>
+<div class="faq-item">
+<h3>Do you offer custom PC builds?</h3>
+<p>Yes. We can recommend and assemble hardware based on your budget and performance goals.</p>
+</div>
+
+<div class="faq-item">
+<h3>Are refurbished components tested?</h3>
+<p>Absolutely. Every component is stress tested and inspected before installation.</p>
+</div>
+
+<div class="faq-item">
+<h3>Do systems come with Windows?</h3>
+<p>Many systems include Windows 11 Home pre-installed and ready to use.</p>
+</div>
+<section>
+</main>
+
+<footer class="site-footer">
+<div class="footer-content">
+        <div class="payment-icons">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/visa.svg" alt="Visa">
+			    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/mastercard.svg" alt="Mastercard">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/applepay.svg" alt="Apple Pay">
+			</div>
+
+<h4>&copy; 2026 Parvs Labs. All Rights Reserved.</h4>
+<p>Website by Janiece Fair</p>
+</div>
+</footer>
+<script>
+function initMediaSlideshow(containerId) {
+  const container = document.getElementById(containerId);
+  if (!container) return;
+  const slides = container.querySelectorAll('.slide');
+  const video = container.querySelector('.slideshow-video');
+  const prevBtn = container.querySelector('.prev');
+  const nextBtn = container.querySelector('.next');
+  
+  let currentIndex = 0;
+
+  function showSlide(newIndex) {
+    slides[currentIndex].classList.remove('active');
+    if (newIndex >= slides.length) {
+      currentIndex = 0;
+    } else if (newIndex < 0) {
+      currentIndex = slides.length - 1;
+    } else {
+      currentIndex = newIndex;
+    }
+
+    slides[currentIndex].classList.add('active');
+    if (video) {
+      if (slides[currentIndex].contains(video)) {
+        video.play().catch(err => console.log("Playback interaction required:", err));
+      } else {
+        video.pause();
+      }
+    }
+  }
+  prevBtn.addEventListener('click', () => showSlide(currentIndex - 1));
+  nextBtn.addEventListener('click', () => showSlide(currentIndex + 1));
+}
+document.addEventListener("DOMContentLoaded", () => {
+  initMediaSlideshow("media-mixer-slideshow");
+});
+
+</script>
+
+</body>
+</html>
